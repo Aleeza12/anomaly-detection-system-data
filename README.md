@@ -1,7 +1,7 @@
 # Anomaly Detection in System Data Using Python
-This project simulates real-world system monitoring data and applies machine learning to detect anomalies in operational metrics.
+Built an end-to-end anomaly detection pipeline using Python, combining statistical analysis and machine learning to identify unusual patterns in system performance data.
 
-Built using Python and machine learning techniques, this system identifies anomalies in structured system event data. It demonstrates a simple workflow for detecting unusual behavior in metrics such as CPU usage, memory usage, network traffic, disk I/O, and failed login attempts.
+This project simulates real-world system monitoring scenarios by generating and analyzing structured event data across metrics such as CPU usage, memory usage, network traffic, disk I/O, and authentication activity. It applies Z-score analysis alongside an Isolation Forest model to detect anomalies, producing both structured outputs and visual insights to support monitoring and decision-making.
 
 ## Features
 - Detects anomalies using Z-score analysis
