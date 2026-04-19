@@ -26,7 +26,7 @@ This project uses Python and machine learning techniques to identify anomalies i
 ```bash
 pip install -r requirements.txt
 python src/anomaly_detection.py
-
+```
 ## Sample Output
 
 ### CPU Usage Anomalies
