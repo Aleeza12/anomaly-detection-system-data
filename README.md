@@ -1,4 +1,5 @@
 # Anomaly Detection in System Data Using Python
+This project simulates real-world system monitoring data and applies machine learning to detect anomalies in operational metrics.
 
 This project uses Python and machine learning techniques to identify anomalies in structured system event data. It demonstrates a simple workflow for detecting unusual behavior in metrics such as CPU usage, memory usage, network traffic, disk I/O, and failed login attempts.
 
